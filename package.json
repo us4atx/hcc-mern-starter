@@ -1,0 +1,18 @@
+{
+  "name": "hcc-mern-starter",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hill Country Coders MERN starter: MongoDB + Express + React (Vite) + Node, one container.",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client install && npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongodb": "^6.12.0"
+  }
+}
